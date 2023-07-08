@@ -45,7 +45,7 @@
 
 | Mode | Keybinding | Function | Description |
 | --- | --- | --- | --- |
-| n | <leader>e | :NvimTreeToggle<CR> | Opens file tree in nvim to add/delete/select files |
+| n | `<leader>e` | :NvimTreeToggle<CR> | Opens file tree in nvim to add/delete/select files |
 
 ### [telescope](https://github.com/nvim-telescope/telescope.nvim)
 
