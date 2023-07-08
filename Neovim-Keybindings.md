@@ -35,6 +35,18 @@
 
 # NVIM Plugin key bindings
 
+### [comment.nvim](https://github.com/numToStr/Comment.nvim)
+
+| Mode | Keybinding | Function | Description |
+| --- | --- | --- | --- |
+| n | `gcc` |  | Line-comment toggle keymap |
+| n | `gbc` |  | Block-comment toggle keymap |
+| n/v | `gc` |  | Line-comment keymap |
+| n/v | `gb` |  | Block-comment keymap |
+| n/v | `gc0` |  | Add comment on the line above |
+| n/v | `gco` |  | Add comment on the line below |
+| n/v | `gcA` |  | Add comment at the end of line |
+
 ### [vim-maximizer](https://github.com/szw/vim-maximizer)
 
 | Mode | Keybinding | Function | Description |
